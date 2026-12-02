@@ -1,0 +1,6 @@
+{
+  "name": "KhảoThí — Hệ thống Thi Trắc Nghiệm Trực Tuyến",
+  "description": "Nền tảng tổ chức thi trắc nghiệm trực tuyến với ngân hàng câu hỏi KaTeX, tính giờ và chấm điểm phía máy chủ, xáo trộn đề thi, quản lý lớp học và nhật ký giám sát.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
